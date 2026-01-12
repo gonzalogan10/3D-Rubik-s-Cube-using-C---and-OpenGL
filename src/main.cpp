@@ -412,26 +412,26 @@ int main() {
 
         // Rotation triggers (if no rotation in progress)
         if (!rotating) {
-            if (keys[SDLK_U]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = 1;  rotatingDirection = +1; rotateElapsed = 0.0f; }
+            if (keys[SDLK_T]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = 1;  rotatingDirection = +1; rotateElapsed = 0.0f; }
             else if (keys[SDLK_Y]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = 1;  rotatingDirection = -1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_I]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = 0;  rotatingDirection = +1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_O]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = 0;  rotatingDirection = -1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_K]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = -1; rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_U]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = 0;  rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_I]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = 0;  rotatingDirection = -1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_O]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = -1; rotatingDirection = +1; rotateElapsed = 0.0f; }
             else if (keys[SDLK_P]) { rotating = true; rotatingAxis = AX_Y; rotatingLayer = -1; rotatingDirection = -1; rotateElapsed = 0.0f; }
 
-            else if (keys[SDLK_V]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = -1; rotatingDirection = +1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_B]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = -1; rotatingDirection = -1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_F]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 0;  rotatingDirection = +1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_G]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 0;  rotatingDirection = -1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_R]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 1;  rotatingDirection = +1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_T]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 1;  rotatingDirection = -1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_F]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = -1; rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_G]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = -1; rotatingDirection = -1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_H]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 0;  rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_J]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 0;  rotatingDirection = -1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_K]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 1;  rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_L]) { rotating = true; rotatingAxis = AX_X; rotatingLayer = 1;  rotatingDirection = -1; rotateElapsed = 0.0f; }
 
-            else if (keys[SDLK_H]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 1;  rotatingDirection = +1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_N]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 1;  rotatingDirection = -1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_Z]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 0;  rotatingDirection = +1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_X]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 0;  rotatingDirection = -1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_C]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = -1; rotatingDirection = +1; rotateElapsed = 0.0f; }
-            else if (keys[SDLK_Q]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = -1; rotatingDirection = -1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_X]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 1;  rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_C]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 1;  rotatingDirection = -1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_V]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 0;  rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_B]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = 0;  rotatingDirection = -1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_N]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = -1; rotatingDirection = +1; rotateElapsed = 0.0f; }
+            else if (keys[SDLK_M]) { rotating = true; rotatingAxis = AX_Z; rotatingLayer = -1; rotatingDirection = -1; rotateElapsed = 0.0f; }
         }
 
         // Camera movement
